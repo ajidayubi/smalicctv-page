@@ -11,7 +11,7 @@
       gtag('config', 'G-82WGX45G41');
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <script>
       /* kelas 'anim' hanya dipasang kalau gerak diizinkan sistem & JS jalan:
          tanpa kelas ini semua elemen tampil normal (tidak ada yang sembunyi) */
@@ -139,44 +139,22 @@
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.75rem; }
       :root{
-        /* latar halaman BERWARNA: gradasi biru laut → teal yang pekat,
-           dengan cahaya emas (kiri atas) dan teal terang (kanan) di atasnya.
-           Teks yang langsung di atas latar memakai --page-ink (terang);
-           teks di dalam kartu tetap memakai --ink di atas --surface. */
-        --bg-grad:linear-gradient(165deg,#1c54c4 0%,#0d7ea6 52%,#0a7a68 100%);
-        --glow:rgba(245,197,66,.38); --glow2:rgba(45,212,191,.32); --dot:rgba(255,255,255,.13);
-        --page-ink:#ffffff; --page-muted:rgba(232,242,255,.8); --page-line:rgba(255,255,255,.35); --page-link:#ffd97d;
-        --surface:#ffffff; --surface2:#efefec; --ink:#191a1c; --muted:#62656a;
-        --line:#e2e1dc; --accent:#8a6d2f; --accent-ink:#ffffff; --gold:#b8934a; --gold-soft:#f4ecd9;
+        /* tema PUTIH BERSIH gaya toko: latar halaman putih, teks gelap,
+           kartu putih dan abu-abu muda dengan garis tipis. Aksen emas lama
+           diganti biru toko yang netral supaya tidak berkesan undangan;
+           tombol WhatsApp tetap hijau. */
+        --page-ink:#191a1c; --page-muted:#62656a; --page-line:#e2e1dc; --page-link:#0b5fa5;
+        --surface:#ffffff; --surface2:#f4f4f1; --ink:#191a1c; --muted:#62656a;
+        --line:#e2e1dc; --accent:#0b5fa5; --accent-ink:#ffffff; --gold:#c9ccd1; --gold-soft:#f1f1ee;
         --rec:#d92d20; --ok:#12805c; --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
         --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
         --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
-        --shadow:0 14px 34px rgba(4,20,40,.35);
-      }
-      @media (prefers-color-scheme: dark){
-        :root{
-          --bg-grad:linear-gradient(165deg,#12275e 0%,#074058 52%,#053f37 100%);
-          --glow:rgba(201,162,75,.24); --glow2:rgba(45,212,191,.18); --dot:rgba(255,255,255,.09);
-          --page-ink:#f4f8ff; --page-muted:rgba(214,232,255,.72); --page-line:rgba(255,255,255,.22); --page-link:#e8c877;
-          --surface:#1a1b1d; --surface2:#242527;
-          --ink:#f0efec; --muted:#a4a7ab; --line:#313235; --accent:#d3ab55; --accent-ink:#1c1607;
-          --gold:#c9a24b; --gold-soft:#2b2517;
-          --rec:#ff5a4e; --ok:#3ecf8e;
-          --shadow:0 14px 34px rgba(0,0,0,.5);
-        }
+        --shadow:0 10px 26px rgba(15,23,42,.10);
       }
       *{box-sizing:border-box}
       html,body{margin:0;padding:0}
       body{color:var(--page-ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased;
-        background-color:#0d5a80;
-        background-image:
-          radial-gradient(880px 460px at 10% -120px, var(--glow), rgba(0,0,0,0) 70%),
-          radial-gradient(780px 500px at 96% 24%, var(--glow2), rgba(0,0,0,0) 70%),
-          radial-gradient(760px 420px at 50% calc(100% + 140px), var(--glow), rgba(0,0,0,0) 70%),
-          radial-gradient(circle, var(--dot) 1.1px, rgba(0,0,0,0) 1.3px),
-          var(--bg-grad);
-        background-size:auto, auto, auto, 22px 22px, auto;
-        background-repeat:no-repeat, no-repeat, no-repeat, repeat, no-repeat}
+        background:#ffffff}
       /* garis aksen tipis polos di tepi paling atas halaman */
       body::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;z-index:80;pointer-events:none;
         background:var(--gold)}
@@ -195,11 +173,11 @@
       .top-shop{margin-bottom:26px}
       .shop-brand{display:flex;align-items:center;gap:12px;margin-bottom:22px}
       .ts-logo{width:52px;height:auto;max-height:52px;object-fit:contain;display:block;flex:none}
-      .ts-name{display:block;font-size:1.06rem;font-weight:800;letter-spacing:.05em;color:#fff;line-height:1.25}
+      .ts-name{display:block;font-size:1.06rem;font-weight:800;letter-spacing:.05em;color:var(--ink);line-height:1.25}
       .ts-sub{display:block;font-size:.85rem;color:var(--page-muted)}
       .ts-title{font-family:var(--sans);font-size:2rem;font-weight:800;line-height:1.18;letter-spacing:-.015em;margin:0 0 12px;max-width:22ch}
       .ts-price{font-size:1rem;color:var(--page-muted);margin:0 0 18px}
-      .ts-price strong{font-size:1.55rem;font-weight:800;color:#fff;letter-spacing:-.01em;margin-left:4px}
+      .ts-price strong{font-size:1.55rem;font-weight:800;color:var(--ink);letter-spacing:-.01em;margin-left:4px}
       .ts-wa{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#22a55b;color:#fff;border:0;border-radius:999px;
         padding:13px 28px;font-size:1rem;font-weight:700;text-decoration:none;min-height:52px;box-shadow:0 10px 24px rgba(34,165,91,.35)}
       .ts-wa:active{transform:scale(.98)}
@@ -287,26 +265,25 @@
 
       section{margin-top:38px}
 
-      /* kartu konten terangkat dari latar berwarna: teks di dalamnya tetap
-         warna tinta kartu, bukan warna teks latar */
-      .feature,.services,.qa,.brand-card{box-shadow:0 10px 26px rgba(4,20,40,.28);color:var(--ink)}
+      /* kartu konten: putih bersih dengan bayangan lembut di atas latar putih */
+      .feature,.services,.qa,.brand-card{box-shadow:0 10px 26px rgba(15,23,42,.08);color:var(--ink)}
       .player-foot{color:var(--ink)}
 
-      /* judul seksi: serif + garis tipis memanjang (di atas latar berwarna) */
+      /* judul seksi: serif + garis tipis memanjang (di atas latar putih) */
       .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
       .sec-head h2{font-family:var(--serif);font-size:1.35rem;font-weight:600;margin:0;letter-spacing:.01em;white-space:nowrap}
       .sec-head .rule{flex:1;height:1px;background:var(--page-line)}
       @media (max-width:480px){.sec-head h2{white-space:normal}}
 
       /* brand SMALI CCTV di bawah video */
-      .brand{position:relative;background:linear-gradient(165deg,#1e2026 0%,#121317 70%);border:1px solid #34363e;border-radius:18px;
-        padding:42px 24px 34px;text-align:center;color:#f2f2f0;box-shadow:var(--shadow)}
+      .brand{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;
+        padding:42px 24px 34px;text-align:center;color:var(--ink);box-shadow:var(--shadow)}
       .brand::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:72px;height:3px;background:var(--gold);border-radius:0 0 3px 3px}
       .brand-logo{width:200px;max-width:62vw;height:auto;display:block;margin:0 auto 18px}
-      .brand h2{font-family:var(--serif);font-size:1.9rem;font-weight:600;margin:0 0 6px;letter-spacing:.16em;color:#fff}
+      .brand h2{font-family:var(--serif);font-size:1.9rem;font-weight:600;margin:0 0 6px;letter-spacing:.16em;color:var(--ink)}
       .brand .tagline{font-size:.98rem;font-weight:600;color:var(--gold);margin:0 0 14px;letter-spacing:.03em}
-      .brand-rule{width:46px;height:1px;background:#3d4048;margin:0 auto 16px}
-      .brand p{max-width:560px;margin:0 auto 10px;color:#c9ccd2;font-size:.96rem}
+      .brand-rule{width:46px;height:1px;background:var(--line);margin:0 auto 16px}
+      .brand p{max-width:560px;margin:0 auto 10px;color:var(--muted);font-size:.96rem}
       .brand p:last-child{margin-bottom:0}
 
       /* kartu alasan pasang CCTV */
@@ -342,7 +319,7 @@
       /* kartu paket harga: foto paket + harga + isi paket + tombol WhatsApp */
       .paket-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
       .paket-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;
-        box-shadow:0 10px 26px rgba(4,20,40,.28);color:var(--ink)}
+        box-shadow:0 10px 26px rgba(15,23,42,.08);color:var(--ink)}
       .paket-photo{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
       .paket-photo img{width:100%;height:190px;object-fit:contain;display:block}
       .paket-card h3{font-size:1.05rem;margin:0 0 4px}
@@ -364,7 +341,7 @@
       .client-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
       .client-tile{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px 20px;
         display:flex;align-items:center;justify-content:center;text-align:center;min-height:98px;
-        box-shadow:0 10px 26px rgba(4,20,40,.28);color:var(--ink)}
+        box-shadow:0 10px 26px rgba(15,23,42,.08);color:var(--ink)}
       .client-tile span{font-family:var(--serif);font-size:1.18rem;font-weight:600;letter-spacing:.02em;line-height:1.3}
       /* ubin logo: latar putih bersih di kedua mode warna supaya logo
          tampil persis seperti aslinya; logo dipasang utuh (contain),
@@ -374,11 +351,11 @@
       .client-note{margin-top:16px;font-size:.95rem;color:var(--page-ink)}
       @media (hover:hover){
         .client-tile{transition:transform .35s ease,box-shadow .35s ease}
-        .client-tile:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(4,20,40,.34)}
+        .client-tile:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(15,23,42,.13)}
       }
       @media (hover:hover){
         .paket-card{transition:transform .35s ease,box-shadow .35s ease}
-        .paket-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(4,20,40,.34)}
+        .paket-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(15,23,42,.13)}
         .paket-photo img{transition:transform .5s ease}
         .paket-card:hover .paket-photo img{transform:scale(1.04)}
       }
@@ -391,7 +368,7 @@
 
       /* lokasi / peta */
       .map-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;
-        box-shadow:0 10px 26px rgba(4,20,40,.28);color:var(--ink)}
+        box-shadow:0 10px 26px rgba(15,23,42,.08);color:var(--ink)}
       .map-frame{border-radius:10px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px}
       .map-frame iframe{display:block;width:100%;height:320px;border:0}
       @media (max-width:480px){.map-frame iframe{height:260px}}
@@ -405,12 +382,12 @@
       .map-btn:active{opacity:.85}
 
       /* kontak / contact person */
-      .contact{background:linear-gradient(165deg,#1e2026 0%,#121317 70%);border:1px solid #34363e;border-radius:18px;
-        padding:36px 24px 32px;text-align:center;color:#f2f2f0;box-shadow:var(--shadow)}
-      .contact h2{font-family:var(--serif);font-size:1.55rem;font-weight:600;margin:0 0 8px;color:#fff}
-      .contact p{max-width:540px;margin:0 auto 10px;color:#c9ccd2;font-size:.96rem}
-      .cp-label{font-size:.82rem;letter-spacing:.14em;color:var(--gold);margin:18px 0 4px;font-weight:700}
-      .cp-number{font-size:1.5rem;font-weight:700;letter-spacing:.04em;color:#fff;margin:0 0 18px;font-variant-numeric:tabular-nums}
+      .contact{background:var(--surface);border:1px solid var(--line);border-radius:18px;
+        padding:36px 24px 32px;text-align:center;color:var(--ink);box-shadow:var(--shadow)}
+      .contact h2{font-family:var(--serif);font-size:1.55rem;font-weight:600;margin:0 0 8px;color:var(--ink)}
+      .contact p{max-width:540px;margin:0 auto 10px;color:var(--muted);font-size:.96rem}
+      .cp-label{font-size:.82rem;letter-spacing:.14em;color:var(--accent);margin:18px 0 4px;font-weight:700}
+      .cp-number{font-size:1.5rem;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0 0 18px;font-variant-numeric:tabular-nums}
       .wa-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#22a55b;color:#fff;border:0;border-radius:999px;
         padding:13px 30px;font-size:1rem;font-weight:700;text-decoration:none;min-height:52px;box-shadow:0 10px 26px rgba(34,165,91,.35)}
       .wa-btn:active{transform:scale(.98)}
@@ -425,13 +402,6 @@
          hanya berlaku bila <html> punya kelas .anim (dipasang skrip di
          <head> saat gerak diizinkan); tanpa itu semua tampil apa adanya. */
 
-      /* lapisan cahaya latar yang bergeser sangat pelan di belakang konten */
-      .bg-drift{position:fixed;inset:-18%;z-index:0;pointer-events:none;opacity:.55;
-        background:
-          radial-gradient(560px 380px at 18% 12%, var(--glow), rgba(0,0,0,0) 70%),
-          radial-gradient(540px 430px at 84% 68%, var(--glow2), rgba(0,0,0,0) 70%);
-        animation:drift 26s ease-in-out infinite alternate}
-      @keyframes drift{from{transform:translate3d(-2.5%,-1.5%,0) scale(1)}to{transform:translate3d(2.5%,2%,0) scale(1.06)}}
       .wrap{position:relative;z-index:1}
 
       /* judul halaman masuk dari atas saat halaman dibuka */
@@ -448,7 +418,7 @@
       /* kartu terangkat halus saat disentuh kursor (layar yang punya hover) */
       @media (hover:hover){
         .feature,.brand-card,.qa{transition:transform .35s ease,box-shadow .35s ease}
-        .feature:hover,.brand-card:hover,.qa:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(4,20,40,.34)}
+        .feature:hover,.brand-card:hover,.qa:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(15,23,42,.13)}
         .brand-photo img{transition:transform .5s ease}
         .brand-card:hover .brand-photo img{transform:scale(1.045)}
         .btn,.map-btn{transition:transform .25s ease,box-shadow .25s ease}
@@ -486,7 +456,7 @@
 
       /* hormati pengaturan gerak minim dari sistem: semua diam */
       @media (prefers-reduced-motion: reduce){
-        body::before,.bg-drift,.marquee-track,.brand::after,.playbtn,.playbtn::after,.wa-btn::after{animation:none !important}
+        body::before,.marquee-track,.brand::after,.playbtn,.playbtn::after,.wa-btn::after{animation:none !important}
         .anim .reveal{opacity:1 !important;transform:none !important;transition:none !important}
         .anim .top-shop,.anim .page-head h1,.anim .page-head .statusbar{animation:none !important}
       }
@@ -501,11 +471,11 @@
       section[id],#beranda{scroll-margin-top:16px}
       .site-nav{position:fixed;top:calc(12px + env(safe-area-inset-top));right:14px;z-index:90}
       .hamburger-btn{width:48px;height:48px;min-height:48px;border-radius:14px;border:1px solid var(--gold);
-        background:var(--surface);box-shadow:0 10px 24px rgba(4,20,40,.35);cursor:pointer;
+        background:var(--surface);box-shadow:0 10px 24px rgba(15,23,42,.14);cursor:pointer;
         display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
       .hamburger-btn span{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--ink);
         transition:transform .25s ease,opacity .2s ease}
-      .hamburger-btn span:nth-child(2){background:var(--gold)}
+      .hamburger-btn span:nth-child(2){background:var(--ink)}
       .hamburger-btn:active{transform:scale(.96)}
       .hamburger-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
       .hamburger-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
@@ -528,8 +498,6 @@
     </style>
   </head>
   <body>
-    <div class="bg-drift" aria-hidden="true"></div>
-
     <!-- MENU HAMBURGER: menempel di pojok kanan atas -->
     <div class="site-nav">
       <button class="hamburger-btn" id="hamburgerBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="hamburgerMenu">
