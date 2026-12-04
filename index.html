@@ -23,7 +23,7 @@
     <title>SMALI CCTV — Jasa Pasang &amp; Servis CCTV Jakarta Barat | Tambora</title>
     <meta name="description" content="SMALI CCTV jasa pasang &amp; servis CCTV Jakarta Barat — Tambora. EZVIZ, Hikvision &amp; HiLook untuk rumah, toko, kantor. Setting online ke HP, garansi 1 tahun." />
     <link rel="canonical" href="https://smalicctv.biz.id/" />
-    <meta name="keywords" content="SMALI CCTV, jasa pasang CCTV, pasang CCTV, servis CCTV, CCTV EZVIZ, CCTV Hikvision, CCTV HiLook, kamera pengawas, pasang CCTV rumah, pasang CCTV toko" />
+    <meta name="keywords" content="SMALI CCTV, jasa pasang CCTV, pasang CCTV, servis CCTV, CCTV EZVIZ, CCTV Hikvision, CCTV HiLook, kamera pengawas, pasang CCTV rumah, pasang CCTV toko, jasa pasang CCTV Jakarta Barat, pasang CCTV Tambora, pasang CCTV Grogol, pasang CCTV Kebon Jeruk, pasang CCTV Cengkareng, pasang CCTV Kembangan, CCTV kantor, CCTV gudang, CCTV ruko, harga pasang CCTV" />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="SMALI CCTV" />
     <meta name="geo.region" content="ID-JK" />
@@ -69,7 +69,17 @@
         { "@type": "Brand", "name": "Hikvision" },
         { "@type": "Brand", "name": "HiLook" }
       ],
-      "sameAs": ["https://wa.me/6285156089548"]
+      "sameAs": ["https://wa.me/6285156089548"],
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Tambora, Jakarta Barat" },
+        { "@type": "AdministrativeArea", "name": "Grogol Petamburan, Jakarta Barat" },
+        { "@type": "AdministrativeArea", "name": "Kebon Jeruk, Jakarta Barat" },
+        { "@type": "AdministrativeArea", "name": "Cengkareng, Jakarta Barat" },
+        { "@type": "AdministrativeArea", "name": "Kembangan, Jakarta Barat" },
+        { "@type": "AdministrativeArea", "name": "Kalideres, Jakarta Barat" },
+        { "@type": "AdministrativeArea", "name": "Palmerah, Jakarta Barat" },
+        { "@type": "AdministrativeArea", "name": "Taman Sari, Jakarta Barat" }
+      ]
     }
     </script>
     <script type="application/ld+json">
@@ -131,6 +141,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Ada. Pemasangan dari SMALI CCTV dilengkapi garansi 1 tahun, jadi kalau ada kendala setelah pemasangan, tinggal hubungi contact person di bawah ini."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa harga pasang CCTV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Harga tergantung merek dan jumlah kamera. Paket EZVIZ C6N (1 kamera indoor WiFi) Rp1.350.000, paket HiLook mulai Rp4.850.000 untuk 4 kamera, dan paket Hikvision mulai Rp5.700.000 untuk 4 kamera. Semua paket sudah termasuk free instalasi, setting online ke HP, dan garansi 1 tahun — rincian lengkapnya ada di bagian Paket Harga di halaman ini."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama proses pemasangannya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tergantung jumlah titik kamera dan kondisi jalur kabel di lokasi. Untuk paket rumah dan toko standar, pemasangan umumnya bisa diselesaikan dalam satu kunjungan. Perkiraan waktu pengerjaan disampaikan di depan saat konsultasi lewat WhatsApp, sebelum pengerjaan dimulai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kalau internet mati, CCTV tetap merekam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tetap. Sistem DVR/NVR merekam ke harddisk dan kamera EZVIZ merekam ke kartu memori tanpa bergantung pada internet. Internet hanya dibutuhkan untuk memantau live dan melihat rekaman dari HP — begitu internet menyala lagi, pantauan dari HP kembali normal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bisa tambah kamera lagi nanti kalau kurang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Sistem DVR tersedia 4, 8, dan 16 channel, jadi Anda bisa mulai dari beberapa kamera dulu lalu menambah titik selama masih ada channel kosong. Kalau channel sudah penuh, perekam bisa di-upgrade ke kapasitas yang lebih besar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wilayah mana saja yang dilayani?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SMALI CCTV berbasis di Tambora, Jakarta Barat, dan melayani pemasangan serta servis di seluruh Jakarta Barat — termasuk Grogol Petamburan, Kebon Jeruk, Cengkareng, Kembangan, Kalideres, Palmerah, dan Taman Sari. Untuk lokasi di luar itu, tanyakan dulu lewat WhatsApp."
           }
         }
       ]
@@ -352,6 +402,20 @@
       .client-tile.logo{background:#fff;padding:20px 22px}
       .client-tile.logo img{display:block;width:auto;height:auto;max-width:100%;max-height:64px;object-fit:contain}
       .client-note{margin-top:16px;font-size:.95rem;color:var(--page-ink)}
+
+      /* ubin wilayah layanan: nama kecamatan Jakarta Barat yang dilayani
+         pasang & servis, satu ubin per kecamatan */
+      .area-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+      .area-tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 14px;
+        text-align:center;box-shadow:0 10px 26px rgba(15,23,42,.08);color:var(--ink)}
+      .area-tile strong{display:block;font-size:.98rem;margin-bottom:2px}
+      .area-tile span{font-size:.82rem;color:var(--muted)}
+      .area-tile.base{border-color:var(--accent)}
+      .area-tile.base span{color:var(--accent);font-weight:600}
+      @media (hover:hover){
+        .area-tile{transition:transform .35s ease,box-shadow .35s ease}
+        .area-tile:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(15,23,42,.13)}
+      }
       @media (hover:hover){
         .client-tile{transition:transform .35s ease,box-shadow .35s ease}
         .client-tile:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(15,23,42,.13)}
@@ -624,6 +688,32 @@
         </div>
       </section>
 
+      <section id="kebutuhan">
+        <div class="sec-head"><h2>CCTV untuk Setiap Kebutuhan</h2><span class="rule"></span></div>
+        <div class="features">
+          <div class="feature reveal">
+            <div class="f-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></div>
+            <h3>CCTV untuk Rumah</h3>
+            <p>Pantau anak, orang tua, dan kondisi rumah saat Anda sedang di luar. Kamera indoor EZVIZ yang bisa berputar cocok untuk ruang keluarga, sementara kamera outdoor menjaga teras, garasi, dan gerbang.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="f-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7l1.5-3.5h13L20 7"/><path d="M4 7h16"/><path d="M4.5 7a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0"/><path d="M5.5 12.5V20h13v-7.5"/><path d="M9.5 20v-4.5h5V20"/></svg></div>
+            <h3>CCTV untuk Toko &amp; Ruko</h3>
+            <p>Awasi kasir, etalase, dan stok barang dari HP kapan saja. Rekaman membantu menelusuri selisih barang atau uang, dan kamera yang terlihat jelas mengurangi niat pencurian di toko Anda.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="f-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/><path d="M10 21v-3h4v3"/></svg></div>
+            <h3>CCTV untuk Kantor</h3>
+            <p>Pantau area kerja, ruang arsip, dan pintu masuk kantor. Sistem Hikvision dengan banyak titik cocok untuk kantor bertingkat dan bisa diperluas mengikuti kebutuhan perusahaan.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="f-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9.5L12 4l9 5.5V21"/><path d="M7 21v-8h10v8"/><path d="M7 17h10"/></svg></div>
+            <h3>CCTV untuk Gudang &amp; Parkiran</h3>
+            <p>Awasi stok, area bongkar muat, dan kendaraan yang keluar-masuk. Kamera outdoor tahan cuaca dengan penglihatan malam menjaga area luas tetap terpantau 24 jam.</p>
+          </div>
+        </div>
+      </section>
+
       <section id="servis-cctv">
         <div class="sec-head"><h2>Servis CCTV Jakarta Barat</h2><span class="rule"></span></div>
         <div class="prose reveal">
@@ -839,6 +929,43 @@
             <h3>Apakah ada garansi?</h3>
             <p>Ada. Pemasangan dari SMALI CCTV dilengkapi garansi 1 tahun, jadi kalau ada kendala setelah pemasangan, tinggal hubungi contact person di bawah ini.</p>
           </div>
+          <div class="qa reveal">
+            <h3>Berapa harga pasang CCTV?</h3>
+            <p>Harga tergantung merek dan jumlah kamera. Paket EZVIZ C6N (1 kamera indoor WiFi) Rp1.350.000, paket HiLook mulai Rp4.850.000 untuk 4 kamera, dan paket Hikvision mulai Rp5.700.000 untuk 4 kamera. Semua paket sudah termasuk free instalasi, setting online ke HP, dan garansi 1 tahun — rincian lengkapnya ada di bagian Paket Harga di halaman ini.</p>
+          </div>
+          <div class="qa reveal">
+            <h3>Berapa lama proses pemasangannya?</h3>
+            <p>Tergantung jumlah titik kamera dan kondisi jalur kabel di lokasi. Untuk paket rumah dan toko standar, pemasangan umumnya bisa diselesaikan dalam satu kunjungan. Perkiraan waktu pengerjaan disampaikan di depan saat konsultasi lewat WhatsApp, sebelum pengerjaan dimulai.</p>
+          </div>
+          <div class="qa reveal">
+            <h3>Kalau internet mati, CCTV tetap merekam?</h3>
+            <p>Tetap. Sistem DVR/NVR merekam ke harddisk dan kamera EZVIZ merekam ke kartu memori tanpa bergantung pada internet. Internet hanya dibutuhkan untuk memantau live dan melihat rekaman dari HP — begitu internet menyala lagi, pantauan dari HP kembali normal.</p>
+          </div>
+          <div class="qa reveal">
+            <h3>Bisa tambah kamera lagi nanti kalau kurang?</h3>
+            <p>Bisa. Sistem DVR tersedia 4, 8, dan 16 channel, jadi Anda bisa mulai dari beberapa kamera dulu lalu menambah titik selama masih ada channel kosong. Kalau channel sudah penuh, perekam bisa di-upgrade ke kapasitas yang lebih besar.</p>
+          </div>
+          <div class="qa reveal">
+            <h3>Wilayah mana saja yang dilayani?</h3>
+            <p>SMALI CCTV berbasis di Tambora, Jakarta Barat, dan melayani pemasangan serta servis di seluruh Jakarta Barat — termasuk Grogol Petamburan, Kebon Jeruk, Cengkareng, Kembangan, Kalideres, Palmerah, dan Taman Sari. Untuk lokasi di luar itu, tanyakan dulu lewat WhatsApp.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="wilayah">
+        <div class="sec-head"><h2>Wilayah Layanan — Jakarta Barat</h2><span class="rule"></span></div>
+        <div class="prose reveal">
+          <p>SMALI CCTV berbasis di Tambora dan melayani <strong>pemasangan CCTV baru, penambahan titik, dan servis CCTV</strong> di seluruh kecamatan Jakarta Barat. Di luar wilayah ini? Tanyakan dulu lewat WhatsApp — selama masih terjangkau, kami usahakan datang.</p>
+        </div>
+        <div class="area-grid">
+          <div class="area-tile base reveal"><strong>Tambora</strong><span>Lokasi toko kami</span></div>
+          <div class="area-tile reveal"><strong>Grogol Petamburan</strong><span>Pasang &amp; servis CCTV</span></div>
+          <div class="area-tile reveal"><strong>Kebon Jeruk</strong><span>Pasang &amp; servis CCTV</span></div>
+          <div class="area-tile reveal"><strong>Cengkareng</strong><span>Pasang &amp; servis CCTV</span></div>
+          <div class="area-tile reveal"><strong>Kembangan</strong><span>Pasang &amp; servis CCTV</span></div>
+          <div class="area-tile reveal"><strong>Kalideres</strong><span>Pasang &amp; servis CCTV</span></div>
+          <div class="area-tile reveal"><strong>Palmerah</strong><span>Pasang &amp; servis CCTV</span></div>
+          <div class="area-tile reveal"><strong>Taman Sari</strong><span>Pasang &amp; servis CCTV</span></div>
         </div>
       </section>
 
@@ -877,7 +1004,7 @@
     </div>
 
     <script>
-      var STREAM_URL = "https://vtmsgpls.ezvizlife.com:4443/v3/openlive/BA0886714_1_1.m3u8?expire=1798435387&id=1046778269947604992&c=16a967456c&t=326376e7a38d4d1b106890732a954351818460e3dc3eddb83fd2064a89f56224&ev=100&u=523163ce54ea41c6b6402135e9d6d7e1";
+      var STREAM_URL = "https://vtmsgpls.ezvizlife.com:4443/v3/openlive/BA0886714_1_1.m3u8?expire=1811905937&id=1048919672808783872&c=16a967456c&t=1f523ff8131727897f5f0d930ad35a2c7599100a4d0430d5c8b15f26948fe352&ev=100&u=e2f4e9a5d4b946d999a30357c142b6a6";
       var HLS_CDNS = [
         "https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js",
         "https://unpkg.com/hls.js@1.5.13/dist/hls.min.js",
